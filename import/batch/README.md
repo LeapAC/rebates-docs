@@ -546,7 +546,6 @@ Full API documentation available in `openapi.json`:
 
 ## Related APIs
 
-- **Webhook Config API** (`/webhook-config`) - Configure webhook URL and custom field names; completed lookups (single and batch) trigger a POST to your URL (see `webhook-config/openapi.json`)
 - **Incentive Reports API** (`/incentive-reports`) - Access reports created by batch jobs
 - **Incentives API** (`/incentives`) - Single lookup endpoint (used internally by worker)
 - **Applications API** (`/applications`) - Manage rebate applications

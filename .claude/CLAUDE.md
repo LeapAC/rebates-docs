@@ -50,7 +50,7 @@ Key configuration file:
 ### Navigation Structure
 The site uses a flat left-nav with groups defined in `docs.json`:
 - **Getting Started**: Introduction, Quickstart
-- **API Reference**: API Guide, endpoint pages, subgroups (Attachments, Batch Lookups, Webhook Config)
+- **API Reference**: API Guide, endpoint pages, subgroups (Attachments, Batch Lookups)
 - **Guides**: Incentives, Applications, Claimed Fields, Program Roadmap
 - Navigation is configured via the `navigation.groups` array in `docs.json`
 - Do NOT use `tabs` — the site uses flat groups in the left sidebar

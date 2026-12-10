@@ -145,7 +145,7 @@ reference:
 
 ```json
 "replacements": [
-  { "from": "https://your-project.supabase.co/storage/v1/object/sign/attachments/", "to": "https://<storage-host>/attachments/" },
+  { "from": "https://storage.example.com/signed/attachments/", "to": "https://<storage-host>/attachments/" },
   { "from": "`uc_customer_partner_address` makes one address reachable by", "to": "Leap holds one customer per address per partner, so", "required": true }
 ]
 ```

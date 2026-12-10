@@ -61,7 +61,6 @@
         "openapi": "api-reference/specs/gcs-applications.json",
         "pages": [
           "api-reference/applications/overview",
-          "api-reference/applications/migrating-from-alpha",
           "GET /beta/incentives/applications",
           "GET /beta/incentives/applications/customer-summary",
           "GET /beta/incentives/applications/{id}",
@@ -168,6 +167,21 @@
     {
       "source": "/api-reference/applications/attachments",
       "destination": "/setup-data-preferences",
+      "permanent": true
+    },
+    {
+      "source": "/api-reference/applications/migrating-from-alpha",
+      "destination": "/api-reference/applications/overview",
+      "permanent": true
+    },
+    {
+      "source": "/import/batch",
+      "destination": "/api-reference/incentives-lookups/overview",
+      "permanent": true
+    },
+    {
+      "source": "/import/batch/README",
+      "destination": "/api-reference/incentives-lookups/overview",
       "permanent": true
     }
   ]
